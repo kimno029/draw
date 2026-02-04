@@ -1,0 +1,38 @@
+.app {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  height: 100dvh;
+  padding: 16px;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.app h1 {
+  margin: 0 0 12px 0;
+  font-size: 1.5rem;
+  color: #333;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+@media (max-width: 480px) {
+  .app {
+    padding: 8px;
+  }
+
+  .app h1 {
+    font-size: 1.25rem;
+    margin-bottom: 8px;
+  }
+}
+
+@media (max-height: 500px) and (orientation: landscape) {
+  .app {
+    padding: 8px;
+  }
+
+  .app h1 {
+    display: none;
+  }
+}
